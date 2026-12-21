@@ -85,8 +85,8 @@ Telegram · REST APIs · Webhooks · OAuth · third-party services
 | Repository | Focus |
 | :--- | :--- |
 | [**rtx3090-llm-benchmarks**](https://github.com/sayomiyori/rtx3090-llm-benchmarks) | **Flagship hub** ([live dashboard](https://sayomiyori.github.io/rtx3090-llm-benchmarks/)) — Qwen4, Glimmer 1.5, GLM-5.3-Flash & DeepSeek-V4.1-Flash-1214 on 1×–3× RTX 3090 |
-| [**qwen4-35b-a3b-lab**](https://github.com/sayomiyori/qwen4-35b-a3b-lab) | 691 / 735 tok/s solo, **4,038 tok/s @48**, **1M `seal2` KV**, BAR1 P2P (26.4 GB/s) |
-| [**glimmer15-lab**](https://github.com/sayomiyori/glimmer15-lab) | Muse Glimmer 1.5 30B: **372.5 tok/s** (+6.7× DFlash2), **7/7** panel, **98.2%** HumanEval |
+| [**qwen4-35b-a3b-lab**](https://github.com/sayomiyori/qwen4-35b-a3b-lab) | 691 solo / 915.9 TP3, **4,729 tok/s @48** stock, **666.5** HE wall (`qwen4_fast`), **10.4K** prefill, **1M `seal2` KV**, BAR1 P2P (26.4 GB/s) |
+| [**glimmer15-lab**](https://github.com/sayomiyori/glimmer15-lab) | Muse Glimmer 1.5 30B: **404.9/426.9 tok/s** (+7.3× `glimmer-turbo`), **92.1** @91K, **375.4 @8**, **7/7** panel, **98.2%** HumanEval |
 | [**3x3090-moe-flash-lab**](https://github.com/sayomiyori/3x3090-moe-flash-lab) | GLM-5.3-Flash (`Maya-M` / `S24`) & DeepSeek-V4.1-Flash-1214 (`98.8% HE`, `118 @8`) |
 | [**rtx3090-videogen-lab**](https://github.com/sayomiyori/rtx3090-videogen-lab) · [**3x3090-ai-lab**](https://github.com/sayomiyori/3x3090-ai-lab) | Video/image generation (`sm_86`) & full 3×3090 host rig archive |
 
